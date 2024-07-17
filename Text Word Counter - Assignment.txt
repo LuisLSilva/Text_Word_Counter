@@ -1,0 +1,91 @@
+
+
+English:
+
+-- Objectives --
+
+The goal is to develop a Java program that analyzes English texts. The texts are read from text files. The result should be a list of words in alphabetical order, 
+indicating the number of occurrences of each word and the respective lines in which they occur. The total number of words in the text should also be displayed. 
+The program should also record the number of occurrences of each alphabetical character, along with the relative frequency of each character (number of occurrences / total number of characters * 100%). 
+The program should allow obtaining a descending ordered list of the n characters that occur most frequently in the text, where n is a number entered by the user. The texts may contain punctuation marks, spaces, 
+or other characters that should be ignored. There should be no distinction between uppercase and lowercase letters. The program should allow exporting the results to a CSV file. For word counting,
+the program should use a binary tree as the main data structure. The lines where each word occurs will be maintained through linked lists. 
+The number of occurrences of the characters found in the text and their relative frequencies are stored in a priority queue implemented with a binary heap (max binary heap), represented implicitly. Java collections cannot be used.
+
+-- Evaluation Criteria --
+
+The evaluation will consider the quality of the chosen algorithms and the way the source code is written (use of comments, code organization, readability, etc.).
+The work can be done individually or in groups (maximum of 2 students) and will be complemented with a final oral presentation (in PowerPoint or equivalent, with a weight of 20% of the grade) to explain its functionality, 
+the data structures used, and a demonstration of the program. The presentation should include a reflection on the results obtained with the character count, 
+which should be compared with the relative frequencies found in the English language (see English letter frequency: https://en.wikipedia.org/wiki/Letter_frequency). 
+The work will be valued if it has a graphical interface. The source code of the work (Java files, preferably the complete project) and the PowerPoint presentation must be submitted.
+
+
+-- Example: --
+
+If the text is:
+There are two ways of constructing a software design:
+One way is to make it so simple that there are obviously no deficiencies,
+and the other way is to make it so complicated that there are no obvious
+deficiencies. ()
+the program should present the following results:
+Word count:
+The word "a" occurs one time in lines 1
+...
+The word "are" occurs three times in lines 1, 2, 3
+The word "way" occurs two times in lines 2, 3
+...
+Number of words: 39
+Letter frequency:
+e: 23 (fr=13.3%)
+o: 16 (fr=9.2%)
+a: 13 (fr=7.5%)
+...
+() C. A. R. Hoare
+
+
+Português:
+
+-- Objetivos -- 
+
+Pretende-se o desenvolvimento de um programa em linguagem Java que analise textos em língua inglesa. Os textos são lidos a partir de ficheiros de texto. O resultado deverá
+ser uma listagem de palavras por ordem alfabética, com indicação do número de ocorrências de cada uma e das respetivas linhas em que ocorre. Deverá ser também apresentado o número total de palavras do texto. 
+O programa deverá ainda registar o número de ocorrências de cada um dos caracteres alfabéticos, registando também a frequência relativa de cada carácter (nº ocorrências / nº total de caracteres * 100%). 
+O programa deverá permitir obter uma lista ordenada de forma decrescente dos n caracteres que ocorrem mais vezes no texto, sendo n um número inserido pelo utilizador.
+Os textos podem ter caracteres de pontuação, espaços ou outros que deverão ser ignorados. Não deve ser feita distinção entre letras maiúsculas e letras minúsculas.
+O programa deverá permitir a exportação dos resultados para um ficheiro em formato csv.
+Para a contagem de palavras programa deverá usar uma árvore binária como estrutura de dados principal. As linhas onde cada palavra ocorre serão mantidas através de listas ligadas.
+Os números de ocorrências dos caracteres encontrados no texto e as respetivas frequências relativas são guardados numa fila com prioridade implementada com uma árvore binária do tipo heap (max binary heap), representada implicitamente.
+Não podem ser usadas coleções do Java.
+
+-- Critérios de Avaliação -- 
+
+Será considerado na avaliação a qualidade dos algoritmos escolhidos e a forma de escrita do código-fonte (uso de comentários, organização do código, legibilidade, etc).
+O trabalho pode ser realizado individualmente ou em grupo (máximo de 2 alunos) e será complementado com uma apresentação oral final (em Powerpoint ou equivalente, com peso de 20% na nota) para explicar o seu funcionamento, 
+as estruturas de dados usadas e uma demonstração do programa.
+A apresentação deverá incluir uma reflexão sobre os resultados obtidos com a contagem de caracteres que deverão ser comparados com as frequências relativas encontradas na língua inglesa.
+(ver English letter frequency: https://en.wikipedia.org/wiki/Letter_frequency ).
+O trabalho será valorizado se tiver uma interface gráfica.
+Deverá ser submetido o código fonte do trabalho (ficheiros .java, preferencialmente o projeto completo) e a apresentação em Powerpoint.
+
+-- Exemplo: -- 
+
+Se o texto for:
+There are two ways of constructing a software design:
+One way is to make it so simple that there are obviously no deficiencies,
+and the other way is to make it so complicated that there are no obvious
+deficiencies. (*)
+o programa deverá apresentar os resultados seguintes:
+Word count:
+The word "a" occurs one time in lines 1
+...
+The word “are” occurs three times in lines 1, 2, 3
+The word “way” occurs two times in lines 2, 3
+...
+Number of words: 39
+Letter frequency:
+e: 23 (fr=13,3%)
+o: 16 (fr=9,2%)
+a: 13 (fr=7,5%)
+...
+(*) C. A. R. Hoare

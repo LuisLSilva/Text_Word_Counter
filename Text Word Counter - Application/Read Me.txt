@@ -1,0 +1,5 @@
+English:
+Double-click the file run.bat to start the program.
+
+Português:
+Clique duas vezes no ficheiro run.bat para iniciar o programa.
